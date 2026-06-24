@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+.claude/
+
+# Linux
+*~
+.directory
+
+# エディタ / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# 生成物（ドキュメントの原本は docs/ の Markdown）
+# PDF も Git で管理したい場合は、次の行を削除してください。
+*.pdf
